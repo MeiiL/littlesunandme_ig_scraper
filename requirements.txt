@@ -1,0 +1,2 @@
+instaloader>=4.10
+anthropic>=0.40.0

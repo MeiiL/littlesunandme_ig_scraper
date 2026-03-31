@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Scraped data (may contain personal info)
+data/reels_raw.json
+
+# Secrets
+.env
+*.env
+
+# OS
+.DS_Store
+Thumbs.db
